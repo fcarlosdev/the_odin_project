@@ -4,7 +4,7 @@ GEM
     actioncable (5.1.7)
       actionpack (= 5.1.7)
       nio4r (~> 2.0)
-      websocket-driver (~> 0.6.1)
+      websocket-driver (~> 0.9.1)
     actionmailer (5.1.7)
       actionpack (= 5.1.7)
       actionview (= 5.1.7)
